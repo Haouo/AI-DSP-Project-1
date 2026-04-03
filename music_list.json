@@ -1,0 +1,170 @@
+[
+    {
+        "title": "Happy",
+        "artist": "Pharrell Williams",
+        "valence": 0.85,
+        "arousal": 0.70,
+        "genre": "Pop"
+    },
+    {
+        "title": "Don't Stop Me Now",
+        "artist": "Queen",
+        "valence": 0.90,
+        "arousal": 0.85,
+        "genre": "Rock"
+    },
+    {
+        "title": "Walking on Sunshine",
+        "artist": "Katrina and the Waves",
+        "valence": 0.88,
+        "arousal": 0.78,
+        "genre": "Pop"
+    },
+    {
+        "title": "Uptown Funk",
+        "artist": "Bruno Mars",
+        "valence": 0.82,
+        "arousal": 0.88,
+        "genre": "Funk/Pop"
+    },
+    {
+        "title": "Lovely Day",
+        "artist": "Bill Withers",
+        "valence": 0.75,
+        "arousal": 0.45,
+        "genre": "Soul"
+    },
+    {
+        "title": "Smells Like Teen Spirit",
+        "artist": "Nirvana",
+        "valence": -0.30,
+        "arousal": 0.90,
+        "genre": "Grunge"
+    },
+    {
+        "title": "In the End",
+        "artist": "Linkin Park",
+        "valence": -0.40,
+        "arousal": 0.75,
+        "genre": "Nu Metal"
+    },
+    {
+        "title": "Killing in the Name",
+        "artist": "Rage Against the Machine",
+        "valence": -0.65,
+        "arousal": 0.95,
+        "genre": "Rap Metal"
+    },
+    {
+        "title": "Somebody That I Used to Know",
+        "artist": "Gotye",
+        "valence": -0.35,
+        "arousal": 0.40,
+        "genre": "Indie Pop"
+    },
+    {
+        "title": "Paint It Black",
+        "artist": "The Rolling Stones",
+        "valence": -0.50,
+        "arousal": 0.80,
+        "genre": "Rock"
+    },
+    {
+        "title": "Someone Like You",
+        "artist": "Adele",
+        "valence": -0.60,
+        "arousal": -0.30,
+        "genre": "Pop Ballad"
+    },
+    {
+        "title": "Mad World",
+        "artist": "Gary Jules",
+        "valence": -0.75,
+        "arousal": -0.60,
+        "genre": "Indie"
+    },
+    {
+        "title": "Everybody Hurts",
+        "artist": "R.E.M.",
+        "valence": -0.55,
+        "arousal": -0.45,
+        "genre": "Alternative Rock"
+    },
+    {
+        "title": "The Sound of Silence",
+        "artist": "Simon & Garfunkel",
+        "valence": -0.50,
+        "arousal": -0.55,
+        "genre": "Folk Rock"
+    },
+    {
+        "title": "Hurt",
+        "artist": "Johnny Cash",
+        "valence": -0.80,
+        "arousal": -0.50,
+        "genre": "Country"
+    },
+    {
+        "title": "Weightless",
+        "artist": "Marconi Union",
+        "valence": 0.30,
+        "arousal": -0.70,
+        "genre": "Ambient"
+    },
+    {
+        "title": "Clair de Lune",
+        "artist": "Debussy",
+        "valence": 0.50,
+        "arousal": -0.60,
+        "genre": "Classical"
+    },
+    {
+        "title": "Gymnopédie No.1",
+        "artist": "Erik Satie",
+        "valence": 0.35,
+        "arousal": -0.65,
+        "genre": "Classical"
+    },
+    {
+        "title": "Banana Pancakes",
+        "artist": "Jack Johnson",
+        "valence": 0.65,
+        "arousal": -0.35,
+        "genre": "Acoustic"
+    },
+    {
+        "title": "Better Together",
+        "artist": "Jack Johnson",
+        "valence": 0.70,
+        "arousal": -0.25,
+        "genre": "Acoustic"
+    },
+    {
+        "title": "Rise Up",
+        "artist": "Andra Day",
+        "valence": 0.45,
+        "arousal": 0.50,
+        "genre": "Soul/Pop"
+    },
+    {
+        "title": "Bohemian Rhapsody",
+        "artist": "Queen",
+        "valence": -0.10,
+        "arousal": 0.60,
+        "genre": "Rock"
+    },
+    {
+        "title": "Lose Yourself",
+        "artist": "Eminem",
+        "valence": -0.15,
+        "arousal": 0.85,
+        "genre": "Hip Hop"
+    },
+    {
+        "title": "Let It Be",
+        "artist": "The Beatles",
+        "valence": 0.25,
+        "arousal": -0.15,
+        "genre": "Rock Ballad"
+    }
+]
